@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140.7 79">
+  <!-- Red background with equal padding on all sides -->
+  <rect width="140.7" height="79" fill="#D2051E"/>
+  <!-- H centered: 10 units padding left/right and top/bottom -->
+  <path fill="#FFFFFF" d="M10,69h32.2V53.5h56.3v15.5h32.2V10h-32.2v15.5H42.2V10H10V69z"/>
+</svg>
